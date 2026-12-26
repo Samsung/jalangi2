@@ -44,7 +44,7 @@
         }
         if (timer.begin === -1) {
             console.log("Trying to suspend inactive timer " + timerName)
-            throw new Error("Trying to resume inactive timer " + timerName);
+            throw new Error("Trying to suspend inactive timer " + timerName);
         }
         timer.total += (now - timer.begin);
         timer.begin = -1;
